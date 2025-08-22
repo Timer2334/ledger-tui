@@ -1,0 +1,19 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+/out/
+
+# Maven build
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Temporary / backup / system files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
