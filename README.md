@@ -1,4 +1,4 @@
-[![Java CI with Maven](https://github.com/Timer2334/ledger-app/actions/workflows/maven.yml/badge.svg)](https://github.com/Timer2334/ledger-app/actions/workflows/maven.yml)
+[![Java CI with Maven](https://github.com/Timer2334/ledger-tui/actions/workflows/maven.yml/badge.svg)](https://github.com/Timer2334/ledger-tui/actions/workflows/maven.yml)
 
 # LedgerTUI
 
@@ -33,8 +33,8 @@ Built with Java 21 and [Lanterna](https://github.com/mabe02/lanterna) — runs e
 ### Build and Run
 
 ```bash
-git clone [https://github.com/Timer2334/ledger-app.git](https://github.com/Timer2334/ledger-app.git)
-cd ledger-app
+git clone [https://github.com/Timer2334/ledger-tui.git](https://github.com/Timer2334/ledger-tui.git)
+cd ledger-tui
 mvn compile dependency:copy-dependencies
 ```
 
@@ -202,7 +202,7 @@ Continuous integration is configured via GitHub Actions (`.github/workflows/mave
 
 Check the latest build history via the workflow badge:
 
-[![Java CI with Maven](https://github.com/Timer2334/ledger-app/actions/workflows/maven.yml/badge.svg)](https://github.com/Timer2334/ledger-app/actions/workflows/maven.yml)
+[![Java CI with Maven](https://github.com/Timer2334/ledger-tui/actions/workflows/maven.yml/badge.svg)](https://github.com/Timer2334/ledger-tui/actions/workflows/maven.yml)
 
 ---
 
